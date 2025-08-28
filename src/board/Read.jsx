@@ -9,6 +9,7 @@ function Read(props) {
   const location = useLocation();
   const navigate = useNavigate();
 
+
   const formatDate = (dateString) => { // 날짜 집어넣으려고 함수 만듦
     if (!dateString) return '';
 
